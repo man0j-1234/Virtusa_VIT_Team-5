@@ -1,0 +1,17 @@
+{"properties": [
+  {
+    "name": "data.mongodb.uri",
+    "type": "java.lang.String",
+    "description": "A description for 'data.mongodb.uri'"
+  },
+  {
+    "name": "jwt.secret",
+    "type": "java.lang.String",
+    "description": "A description for 'jwt.secret'"
+  },
+  {
+    "name": "jwt.expiration",
+    "type": "java.lang.String",
+    "description": "A description for 'jwt.expiration'"
+  }
+]}
